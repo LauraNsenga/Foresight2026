@@ -1,4 +1,4 @@
-# 🩺 Women's Cancer Detection App
+# Women's Cancer Detection App
 
 An AI-powered tool for early detection of breast, cervical, and uterine cancers.
 Users can upload medical images OR fill a symptom questionnaire — the app returns
