@@ -36,7 +36,7 @@ her-sight-2026/
 ```bash
 cd backend
 pip install -r requirements.txt
-cp .env.example .env        # Add your ANTHROPIC_API_KEY
+cp .env.example .env        
 uvicorn main:app --reload
 ```
 
